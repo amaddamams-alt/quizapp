@@ -1,0 +1,131 @@
+{
+  "formatVersion": 1,
+  "id": "sv-skogen-001",
+  "version": 1,
+  "language": "sv",
+  "type": "story",
+  "title": "Skogens hemlighet",
+  "story": "Det var en tidig lördagsmorgon när Elsa och hennes hund Pricken gick ut i skogen. Solen lyste genom träden och fåglarna sjöng högt. Elsa hade en karta i fickan och en liten ryggsäck med vatten och kanelbullar.\n\nPlötsligt stannade Pricken och skällde. Bakom en stor sten satt en liten igelkott som såg rädd ut. Elsa lade sig försiktigt på knä och pratade med mjuk röst. Efter en stund vågade igelkotten komma fram.\n\nElsa och Pricken hjälpte igelkotten tillbaka till en lugn buske nära en bäck. Sedan gick de hem igen, glada över att ha fått en ny vän.",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "Vad heter Elsas hund?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Pricken"
+        },
+        {
+          "id": "B",
+          "text": "Snoken"
+        },
+        {
+          "id": "C",
+          "text": "Kotten"
+        },
+        {
+          "id": "D",
+          "text": "Bäcken"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "I berättelsen står det att Elsa och hennes hund Pricken gick ut i skogen. Därför är rätt svar Pricken."
+    },
+    {
+      "id": "q2",
+      "prompt": "Vilket djur hittade de bakom en stor sten?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "en räv"
+        },
+        {
+          "id": "B",
+          "text": "en igelkott"
+        },
+        {
+          "id": "C",
+          "text": "en hare"
+        },
+        {
+          "id": "D",
+          "text": "en groda"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Bakom den stora stenen satt en liten igelkott. Därför är rätt svar en igelkott."
+    },
+    {
+      "id": "q3",
+      "prompt": "Vad fanns i Elsas ryggsäck?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "En bok och en filt"
+        },
+        {
+          "id": "B",
+          "text": "Bara en karta"
+        },
+        {
+          "id": "C",
+          "text": "En ficklampa och godis"
+        },
+        {
+          "id": "D",
+          "text": "Vatten och kanelbullar"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "I berättelsen står det att Elsa hade en liten ryggsäck med vatten och kanelbullar. Därför är rätt svar vatten och kanelbullar."
+    },
+    {
+      "id": "q4",
+      "prompt": "Hur hjälpte Elsa och Pricken igelkotten?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "De tog den med hem"
+        },
+        {
+          "id": "B",
+          "text": "De gav den en kanelbulle"
+        },
+        {
+          "id": "C",
+          "text": "De lämnade den på en sten"
+        },
+        {
+          "id": "D",
+          "text": "De följde den till en lugn buske nära en bäck"
+        }
+      ],
+      "correctChoiceId": "D",
+      "explanation": "Elsa och Pricken hjälpte igelkotten tillbaka till en lugn buske nära en bäck. Därför är rätt svar att de följde den dit."
+    },
+    {
+      "id": "q5",
+      "prompt": "Hur kände sig Elsa och Pricken när de gick hem?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Arga"
+        },
+        {
+          "id": "B",
+          "text": "Glada"
+        },
+        {
+          "id": "C",
+          "text": "Rädda"
+        },
+        {
+          "id": "D",
+          "text": "Hungriga"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Berättelsen säger att de gick hem glada över att ha fått en ny vän. Därför är rätt svar glada."
+    }
+  ]
+}
