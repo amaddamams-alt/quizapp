@@ -1,0 +1,130 @@
+{
+  "formatVersion": 1,
+  "id": "sv-matte-001",
+  "version": 1,
+  "language": "sv",
+  "type": "math",
+  "title": "Räkneäventyret",
+  "questions": [
+    {
+      "id": "q1",
+      "prompt": "24 + 18 = ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "40"
+        },
+        {
+          "id": "C",
+          "text": "42"
+        },
+        {
+          "id": "D",
+          "text": "44"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Börja med 24 och lägg till 10 så att du får 34. Lägg sedan till 8 och du får 42. Du kan också räkna 20 + 10 = 30 och 4 + 8 = 12, och sedan 30 + 12 = 42."
+    },
+    {
+      "id": "q2",
+      "prompt": "52 − 17 = ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "35"
+        },
+        {
+          "id": "B",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "text": "45"
+        },
+        {
+          "id": "D",
+          "text": "33"
+        }
+      ],
+      "correctChoiceId": "A",
+      "explanation": "Räkna bakåt i två steg: 52 − 10 = 42 och sedan 42 − 7 = 35. Du kan också tänka 17 + 35 = 52."
+    },
+    {
+      "id": "q3",
+      "prompt": "6 × 7 = ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "36"
+        },
+        {
+          "id": "B",
+          "text": "42"
+        },
+        {
+          "id": "C",
+          "text": "48"
+        },
+        {
+          "id": "D",
+          "text": "13"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Gånger är samma sak som upprepad addition. Räkna 6 sju gånger: 6 + 6 + 6 + 6 + 6 + 6 + 6 = 42. Du kan också använda 6 × 5 = 30 och 6 × 2 = 12, och sedan 30 + 12 = 42."
+    },
+    {
+      "id": "q4",
+      "prompt": "56 ÷ 8 = ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "6"
+        },
+        {
+          "id": "B",
+          "text": "8"
+        },
+        {
+          "id": "C",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "text": "9"
+        }
+      ],
+      "correctChoiceId": "C",
+      "explanation": "Delat på betyder att dela lika många i varje grupp. Fråga dig hur många grupper med 8 som behövs för att få 56. Räkna 8, 16, 24, 32, 40, 48, 56 – då har du räknat 7 grupper. Alltså är 56 ÷ 8 = 7."
+    },
+    {
+      "id": "q5",
+      "prompt": "9 × 4 = ?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "32"
+        },
+        {
+          "id": "B",
+          "text": "36"
+        },
+        {
+          "id": "C",
+          "text": "13"
+        },
+        {
+          "id": "D",
+          "text": "40"
+        }
+      ],
+      "correctChoiceId": "B",
+      "explanation": "Upprepad addition: 9 + 9 + 9 + 9 = 36. Du kan också tänka 9 × 2 = 18 och sedan 18 + 18 = 36."
+    }
+  ]
+}
