@@ -2,9 +2,7 @@ name: Deploy site
 on:
   push:
     branches: [main]
-    paths:
-      - "site/**"
-      - ".github/workflows/deploy-site.yml"
+    paths: ["site/**"]
 permissions:
   pages: write
   id-token: write
@@ -15,9 +13,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Generate catalog
-        run: |
-          node -e 'const fs = require("node:fs"); const files = fs.readdirSync("site").filter(file => file.endsWith(".json") && file !== "catalog.json").sort(); fs.writeFileSync("site/catalog.json", JSON.stringify(files, null, 2) + "\n");'
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
