@@ -1,0 +1,29 @@
+{
+  "formatVersion": 1,
+  "packs": [
+    {
+      "id": "sv-matte-001",
+      "version": 1,
+      "language": "sv",
+      "type": "math",
+      "title": "Räkneäventyret",
+      "description": "Fem frågor om plus, minus, gånger och delat på.",
+      "questionCount": 5,
+      "url": "packs/sv-matte-001-v1.json",
+      "sha256": "807197dd3b8392d58f9c9af0abfba116d6b176d4c6cfe748cf7b3574e2ca53dc",
+      "byteCount": 2906
+    },
+    {
+      "id": "sv-skogen-001",
+      "version": 1,
+      "language": "sv",
+      "type": "story",
+      "title": "Skogens hemlighet",
+      "description": "Läs en berättelse om Elsa och hennes hund Pricken i skogen och svara på fem frågor.",
+      "questionCount": 5,
+      "url": "packs/sv-skogen-001-v1.json",
+      "sha256": "d5ce0f399a8707de141a99c0556dad2b362bc34dbd800a6f62481e00f0e5744f",
+      "byteCount": 3679
+    }
+  ]
+}
